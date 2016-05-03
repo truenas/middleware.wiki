@@ -18,7 +18,7 @@ This is where we list the FreeNAS documentation conventions.
 
 **Units of measure**
 
-Leave a space between the number and unit of measure. For example: 8 KB, 8 MB, 8 GB, 8 TB. 
+Put a space between the numbers and units of measure. For example: 8 KB, 8 MB, 8 GB, 8 TB. 
 
 **Capitalization** 
 
