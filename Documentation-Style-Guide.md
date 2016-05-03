@@ -1,3 +1,5 @@
+**Introduction**  
+
 The FreeNAS documentation conventions are listed in this style guide. We encourage all contributors to the FreeNAS Users Guide, or any other FreeNAS documentation, to follow these guidelines. 
  
 
