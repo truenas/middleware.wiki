@@ -22,4 +22,4 @@ Put a space between the numbers and units of measure. For example: 8 KB, 8 MB, 8
 
 **Capitalization** 
 
-Only proper names, menu items, and brand names should always be capitalized. For example: FreeNAS®, FreeNAS® Users Guide, and Guide. 
+Proper nouns, menu items, and brand names should always be capitalized. For example: FreeNAS®, FreeNAS® Users Guide, and Guide. 
