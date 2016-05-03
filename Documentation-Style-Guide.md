@@ -1,4 +1,4 @@
-This is where we list the FreeNAS documentation conventions.  
+This is where we list the FreeNAS documentation conventions. 
 
 **Typographical Conventions**  
 
@@ -14,6 +14,12 @@ This is where we list the FreeNAS documentation conventions.
 
 * **bold text:** used to emphasize an important point.
 
-* *italic text:* used to represent device names or text that is input into a GUI field.
+* *italic text:* used to represent device names or text that is input into a GUI field.  
 
-* Leave a space between a number and its units. For example: 8 KB, 8 MB, 8 GB, 8 TB. 
+**Units of measure**
+
+Leave a space between the number and unit of measure. For example: 8 KB, 8 MB, 8 GB, 8 TB. 
+
+**Capitalization** 
+
+Any references to the "FreeNAS® Users Guide" or “Guide” must be capitalized. 
