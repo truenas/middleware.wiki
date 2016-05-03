@@ -1,4 +1,4 @@
-This is where we list the FreeNAS documentation conventions. 
+The FreeNAS documentation conventions are listed in this style guide. 
 
 **Typographical Conventions**  
 
