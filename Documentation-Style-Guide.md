@@ -30,3 +30,6 @@ Put a space between the number and temperature unit. For example:  25 C°, 77 F�
 **Capitalization** 
 
 Proper nouns, menu items, and brand names should always be capitalized. For example: FreeNAS®, FreeNAS® Users Guide, and Guide. 
+
+The starting sentences of admonitions should now be capitalized. For example: 
+Apple (AFP) Shares: the Apple File Protocol (AFP) type of share is a good choice if all of your computers run Mac OS X.
