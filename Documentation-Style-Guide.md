@@ -23,6 +23,10 @@ The FreeNAS documentation conventions are listed in this style guide. We encoura
 
 Put a space between the numbers and units of measure. For example: 8 KB, 8 MB, 8 GB, 8 TB. 
 
+**Units of temperature**
+
+Put a space between the number and temperature unit. For example:  25 C°, 77 F°. 
+
 **Capitalization** 
 
 Proper nouns, menu items, and brand names should always be capitalized. For example: FreeNAS®, FreeNAS® Users Guide, and Guide. 
